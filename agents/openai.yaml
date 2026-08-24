@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Text Format"
+  short_description: "Review and improve natural human-style prose"
+  default_prompt: "Use $human-text-format to review this text for AI-like patterns and improve its naturalness without fabricating personal experience."
