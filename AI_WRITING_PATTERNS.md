@@ -2,6 +2,7 @@
 
 **Research note — 24 August 2026**  
 **Last reviewed:** 24 August 2026 · **Next scheduled review:** 24 November 2026  
+**Last edited:** 23 November 2026 (fix table and candidate patterns added; no new source review)\
 See [MAINTENANCE.md](MAINTENANCE.md) for the update workflow and changelog.
 
 ## Executive summary
@@ -9,6 +10,31 @@ See [MAINTENANCE.md](MAINTENANCE.md) for the update workflow and changelog.
 AI-generated prose often has a recognizable *cluster* of tendencies: predictable word choice, smooth but repetitive sentence rhythm, explicit signposting, generic claims, polished grammar, and a helpful/formal tone. These tendencies are useful prompts for closer reading, but none is a reliable authorship test by itself. A person can write this way, and a model can be prompted or edited out of it.
 
 The most defensible question is not “does this sound like AI?” but “what evidence do we have about how this text was produced?” Draft history, version history, notes, source use, and a conversation with the author are generally more informative than a single detector score.
+
+## Quick reference: patterns and fixes
+
+Use this table during revision. The sections below explain each pattern and its evidence. A fix applies only when the pattern is actually weakening the text, not just because it is present.
+
+| Pattern | What it looks like | Typical fix |
+|---|---|---|
+| Generic abstraction | *landscape, dynamics, challenges, implications* | Name the specific thing, number, or example. If the author hasn't supplied one, flag it. |
+| Elevated verbs and intensifiers | *delve, foster, unlock, crucial, transformative* | Use the plain verb. Delete intensifiers unless the claim is defended. |
+| Stock phrases | *it is important to note*, *plays a crucial role*, *in today's world* | Delete the phrase and keep the claim, or state why it matters. |
+| Answer wrapper | *Here's a breakdown…*, *Let's dive in*, *I hope this helps* | Delete it and start with the answer. |
+| Prompt restatement | The opening paraphrases the question | Delete it, or replace it with the answer's main point. |
+| Repeated conclusion | The ending restates the introduction | Cut it, or end on a consequence, open question, or next step. |
+| Boilerplate transitions | *Furthermore, Moreover, Additionally* | Delete them, or use a connective that states the actual relationship (*because*, *so*, *despite*). |
+| Caveat sandwich | Claim, then "however", then a safer restatement | Keep the one qualification that matters and commit to a position. |
+| Agency avoidance | *It is believed…*, *mistakes were made*, *this can lead to* | Name who acted. If unknown, flag it for the author. |
+| Uniform rhythm | Sentences of similar length and shape | Combine some, split others, and vary how paragraphs open. |
+| "Not X, it's Y" reframe | *It's not just a tool — it's a mindset.* | State Y directly. Keep the contrast only if someone actually believes X. |
+| Reflexive triads | *clear, concise, and compelling* | Keep the item that matters most, or the two that are actually different. |
+| Filler sincerity | *genuinely, truly, honestly, really* | Delete it. |
+| Slogan ending | *The future is collaborative.* | End on the last substantive point. |
+| Bold-label lists | **Label:** sentence, repeated | Use prose when the items connect, or plain bullets when they don't. |
+| Decorative emoji or headings | 🚀 before headings, a heading over every two sentences | Remove them unless the genre expects them. |
+| Unsupported specificity | Precise numbers or citations with no source | Verify, source, or remove them. Never invent a replacement. |
+| Named but ungrounded feeling | *a profound sense of purpose* | Ask the author for the event behind it. Don't supply one. |
 
 ## 1. Lexical patterns: words that do too much work
 
@@ -105,6 +131,14 @@ These are useful additions to the checklist, but they should be treated as *cand
 - **Register flattening:** distinct audiences or speakers are given the same polished, neutral voice. Character dialogue, quoted material, or domain-specific language may sound interchangeable with the narrator.
 - **Low-risk chronology:** narratives often summarize events in a clean sequence with little temporal messiness, interruption, uncertainty, or competing perspective. This is more relevant to stories and biographies than to analytical prose.
 
+The following were added in November 2026 from editorial observation of chatbot output. They have not yet been checked against peer-reviewed research or the comparison samples described in [MAINTENANCE.md](MAINTENANCE.md), so treat them as contextual clues with anecdotal support:
+
+- **"Not X, it's Y" reframes:** a sentence denies a claim nobody made in order to stress the real one (*It's not just about technology — it's about people*). Used once, this is ordinary rhetoric. Repeated, especially with an em dash, it becomes a template.
+- **Reflexive triads:** lists of three adjectives, nouns, or clauses appear by default (*faster, safer, and more reliable*), even when the third item adds nothing. Speeches and marketing use triads deliberately, so the signal is how often they appear and whether the items are actually different.
+- **Filler sincerity:** words such as *genuinely*, *truly*, *honestly*, and *really* used to add warmth or emphasis without adding meaning.
+- **Slogan endings:** a paragraph or document closes on a short, quotable line (*The future is collaborative.*) that sums up the piece as a tagline rather than finishing the argument.
+- **Decorative formatting:** emoji used as bullets or heading markers, and headings placed over very short sections. Both are normal on some social platforms and in some internal docs, so judge them against the destination.
+
 These patterns are genre-dependent. A customer-support reply, grant proposal, encyclopedia entry, and literary monologue should not be judged against the same baseline.
 
 ## 9. What automated detectors are actually measuring
@@ -154,6 +188,7 @@ Use this as a reading aid, not a scoring rubric:
 - Does the passage use repeated caveat sandwiches, answer wrappers, or bold-label list templates?
 - Are agency, sources, and responsibility blurred by passive or impersonal phrasing?
 - Does the text contain unsupported precision, instruction residue, or locally coherent but globally drifting claims?
+- Are there repeated "not X, it's Y" reframes, default lists of three, filler sincerity words, or slogan endings?
 - Is there independent evidence about the writing process?
 
 Several answers may justify closer review. They do not establish AI authorship.

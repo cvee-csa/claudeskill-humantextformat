@@ -67,6 +67,15 @@ Remove or soften a claim when it is contradicted by stronger research, fails acr
 
 ## Update log
 
+### 2026-11-23
+
+- **Sources reviewed:** none. This was a usability update, not the scheduled evidence review, which is still due on 2026-11-24.
+- **Patterns added or revised:** added "not X, it's Y" reframes, reflexive triads, filler sincerity, slogan endings, and decorative formatting as contextual clues with anecdotal support. Added a quick-reference table mapping patterns to fixes.
+- **Claims softened or removed:** none.
+- **Fairness/reliability check:** the new patterns are labeled as unverified and genre-dependent. They should be tested against comparison samples at the next review and removed if they only describe ordinary rhetoric or marketing style.
+- **Comparison samples tested:** none.
+- **Reason for change:** the skill had no worked examples and no direct mapping from patterns to edits. Added `EXAMPLES.md` and a self-check step in `SKILL.md` so revisions don't introduce new patterns while removing old ones.
+
 ### 2026-08-24
 
 - Created the initial analysis from Pangram, OpenAI, detector-bias research, detector-robustness research, and an ACL survey.
